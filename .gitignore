@@ -1,0 +1,16 @@
+# Ignore binary files
+crud-api
+crud-api.exe
+*.exe
+
+# Ignore Go build cache
+*.test
+*.out
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
